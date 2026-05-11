@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-boost/
+
+# Arc Boost widget (separate sub-app, not part of the public repo)
+arc-boost/
+vite.boost.config.js
+
+# Local env files (never commit secrets / personal wallet)
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
